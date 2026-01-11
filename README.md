@@ -1,0 +1,2 @@
+# deteksi-covid-streamlit1
+UAS STRUKTUR DATA ( SHANDI JULIAN - 20211310087 )
